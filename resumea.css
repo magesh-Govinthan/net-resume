@@ -1,0 +1,283 @@
+body{
+    font-family: 'PT Sans', sans-serif;
+    color: aliceblue;
+}
+.full{
+    text-align: center;
+    background: cadetblue;
+     height: 800px;
+    width: 300px;
+    position: relative;
+    box-shadow: 5px;
+    border-radius:5px;
+}
+img{
+    top: 50px;
+    left: 50px;
+    height: 150px;
+    width:150px;
+    border-radius: 50%;
+    position: absolute;
+}
+.name{
+     position: absolute;
+      top: 200px;
+    left: 60px;
+}
+.pro{
+      position: absolute;
+      top: 250px;
+    left: 30px;
+}
+.me{
+ position: absolute;
+ top: 300px;
+    left: 20px;
+}
+.para{
+   padding-right:30px ;
+     position: absolute;
+  top: 330px;
+    left: 20px;
+}
+.cont{
+  position: absolute;
+ top: 470px;
+    left: 20px;  
+
+}
+.iphn{
+   position: absolute;
+ top: 520px;
+    left: 20px; 
+}
+.no{
+   position: absolute;
+ top: 520px;
+    left: 45px;    
+}
+.gmail{
+    position: absolute;
+    top: 550px;
+    left: 20px;
+}
+.ngmail{
+position: absolute;
+ top: 550px;
+ 
+    left: 45px;
+}
+.loc{
+    position: absolute;
+   
+ top: 580px;
+    left: 20px;
+}
+.nloc{
+    position: absolute;
+     top: 580px;
+    left: 45px;
+}
+.at{
+  position: absolute;
+ top: 610px;
+    left: 20px;
+}
+.nat{
+     position: absolute;
+ top: 610px;
+    left: 45px;
+}
+.full1{
+   background: pink;
+   left:302px;
+     height: 800px;
+    width: 700px;  
+  position: absolute;
+  box-shadow: 2px;
+    border-radius:5px;
+}
+.edu{
+position: absolute;
+top:30px;
+left:20px;
+}
+.iedu{
+   position: absolute;
+top:100px;
+left:20px; 
+
+}
+.edu1{
+position: absolute;
+top:80px;
+left:50px;
+padding:10px;
+}
+.ischl{
+   position: absolute;
+top:180px;
+left:20px;  
+}
+.schl{
+position: absolute;
+top:160px;
+left:50px;
+padding: 10px;
+}
+.ischl1{
+   position: absolute;
+top:260px;
+left:20px;  
+}
+.schl1{
+position: absolute;
+top:240px;
+left:50px;
+padding:10px;
+}
+.tools{
+   position: absolute;
+top:320px;
+left:20px;
+ 
+}
+.w1{
+    position: absolute;
+top:380px;
+left:20px;
+}
+.box1{
+    position: absolute;
+top:387px;
+border: 1px solid black;
+left:100px;
+height:2px;
+width:410px
+}
+.obox1{
+    position: absolute;
+top:387px;
+border: 2px solid cadetblue;
+left:100px;
+height:0px;
+width:400px
+}
+.ex{
+    position: absolute;
+top:430px;
+left:20px;
+}
+.box2{
+    position: absolute;
+top:437px;
+border: 1px solid black;
+left:100px;
+height:2px;
+width:410px
+}
+.obox2{
+    position: absolute;
+top:437px;
+border: 2px solid cadetblue;
+left:100px;
+height:0px;
+width:400px
+}
+.pp{
+    position: absolute;
+top:480px;
+left:20px;
+}
+.box3{
+    position: absolute;
+top:489px;
+border: 1px solid black;
+left:100px;
+height:2px;
+width:410px
+}
+.obox3{
+    position: absolute;
+top:489px;
+border: 2px solid cadetblue;
+left:100px;
+height:0px;
+width:370px
+}
+.vs{
+    position: absolute;
+top:540px;
+left:20px;
+}
+.box4{
+    position: absolute;
+top:549px;
+border: 1px solid black;
+left:100px;
+height:2px;
+width:410px
+}
+.obox4{
+    position: absolute;
+top:549px;
+border: 2px solid cadetblue;
+left:100px;
+height:0px;
+width:330px
+}
+.inte{
+    position: absolute;
+top:580px;
+left:20px; 
+}
+.game{
+     position: absolute;
+ top:650px;
+left:60px;
+}
+.pet{
+     position: absolute;
+ top:650px;
+left:160px;
+}
+.book{
+    position: absolute;
+ top:650px;
+left:260px;
+}
+.mus{
+    position: absolute;
+ top:650px;
+left:360px;
+}
+.per{
+    position: absolute;
+ top:650px;
+left:460px;
+}
+.game1{
+   position: absolute;
+ top:680px;
+left:50px; 
+}
+.pet1{
+  position: absolute;
+ top:680px;
+left:160px;   
+}
+.book1{
+     position: absolute;
+ top:680px;
+left:250px;  
+}
+.mus1{
+     position: absolute;
+ top:680px;
+left:350px;  
+}
+.per1{
+     position: absolute;
+ top:680px;
+left:450px;
+}
